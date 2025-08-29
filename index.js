@@ -5,10 +5,10 @@ const app = express();
 app.use(bodyParser.json());
 
 // Change these values to your details
-const FULL_NAME = "nitish_arvapalli"; // lowercase only
-const DOB = "13022005"; // ddmmyyyy
-const EMAIL = "nitish.arvapalli2022@vitstudent.ac.in";
-const ROLL_NUMBER = "22BCE3143";
+const FULL_NAME = "mayank_m"; // lowercase only
+const DOB = "30112004"; // ddmmyyyy
+const EMAIL = "mayank.m2022@vitstudent.ac.in";
+const ROLL_NUMBER = "22BCE3115";
 
 // POST route
 app.post("/bfhl", (req, res) => {
